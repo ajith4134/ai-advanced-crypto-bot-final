@@ -1,0 +1,58 @@
+{
+  "_TEST_IDEA": {
+    "wins": 14,
+    "total": 21,
+    "total_pnl": 42.0,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-09T10:02:32.505495+00:00"
+  },
+  "W_TEST": {
+    "wins": 1,
+    "total": 2,
+    "total_pnl": 3.0,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-09T10:04:25.003141+00:00"
+  },
+  "W_T": {
+    "wins": 1,
+    "total": 2,
+    "total_pnl": 3.0,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-09T10:05:39.604045+00:00"
+  },
+  "W": {
+    "wins": 1,
+    "total": 2,
+    "total_pnl": 3.0,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-09T10:06:53.643238+00:00"
+  },
+  "ALTCOIN_SEASON_ROTATION": {
+    "wins": 0,
+    "total": 1,
+    "total_pnl": -7.749157245285729,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-10T05:36:07.053221+00:00"
+  },
+  "ANTI_SIGNAL": {
+    "wins": 0,
+    "total": 1,
+    "total_pnl": -10.755706218893046,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-10T08:15:30.751820+00:00"
+  },
+  "REGIME_GAP_EXPLORER": {
+    "wins": 0,
+    "total": 1,
+    "total_pnl": -8.524694712741885,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-10T10:13:26.474104+00:00"
+  }
+}

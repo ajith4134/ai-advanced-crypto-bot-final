@@ -1,0 +1,1 @@
+{"symbol": "BANKUSDT", "strategy": "candlestick_pattern", "mfe_samples": [1.1019077517507843], "mae_samples": [0.6158657329147628], "avg_mfe": 1.1019077517507843, "avg_mae": 0.6158657329147628, "p75_mfe": 1.1019077517507843, "p25_mae": 0.6158657329147628, "count": 1}

@@ -1,0 +1,1 @@
+{"symbol": "RAVEUSDT", "strategy": "cvd_momentum", "mfe_samples": [0.1169702137380418], "mae_samples": [4.96335097520168], "avg_mfe": 0.1169702137380418, "avg_mae": 4.96335097520168, "p75_mfe": 0.1169702137380418, "p25_mae": 4.96335097520168, "count": 1}

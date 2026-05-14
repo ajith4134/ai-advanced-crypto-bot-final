@@ -1,0 +1,1 @@
+{"symbol": "ZEREBROUSDT", "strategy": "candlestick_pattern", "mfe_samples": [0.5896514020120266], "mae_samples": [0.17124746337871388], "avg_mfe": 0.5896514020120266, "avg_mae": 0.17124746337871388, "p75_mfe": 0.5896514020120266, "p25_mae": 0.17124746337871388, "count": 1}

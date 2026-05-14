@@ -1,0 +1,107 @@
+[
+  {
+    "name": "evolved_515312",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 3.735,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.571,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.3255,
+    "generation": 0
+  },
+  {
+    "name": "evolved_516682",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 3.941,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.571,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.3255,
+    "generation": 1
+  },
+  {
+    "name": "evolved_518229",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 3.941,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.571,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.3255,
+    "generation": 1
+  },
+  {
+    "name": "evolved_518232",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 3.941,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.571,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.3255,
+    "generation": 2
+  },
+  {
+    "name": "evolved_518232",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 4.029,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.571,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.3255,
+    "generation": 1
+  }
+]

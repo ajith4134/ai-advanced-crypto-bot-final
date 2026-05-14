@@ -1,0 +1,1 @@
+{"symbol": "HUMAUSDT", "strategy": "candlestick_pattern", "mfe_samples": [0.3748728400916669], "mae_samples": [0.04145141495942487], "avg_mfe": 0.3748728400916669, "avg_mae": 0.04145141495942487, "p75_mfe": 0.3748728400916669, "p25_mae": 0.04145141495942487, "count": 1}

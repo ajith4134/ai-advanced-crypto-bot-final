@@ -1,0 +1,1 @@
+{"symbol": "MYXUSDT", "strategy": "cvd_momentum", "mfe_samples": [0.333609187021512], "mae_samples": [1.1025009114108633], "avg_mfe": 0.333609187021512, "avg_mae": 1.1025009114108633, "p75_mfe": 0.333609187021512, "p25_mae": 1.1025009114108633, "count": 1}

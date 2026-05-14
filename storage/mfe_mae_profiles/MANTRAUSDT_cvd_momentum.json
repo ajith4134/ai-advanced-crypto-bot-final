@@ -1,0 +1,1 @@
+{"symbol": "MANTRAUSDT", "strategy": "cvd_momentum", "mfe_samples": [0.6522416979315321], "mae_samples": [0.6754674642675259], "avg_mfe": 0.6522416979315321, "avg_mae": 0.6754674642675259, "p75_mfe": 0.6522416979315321, "p25_mae": 0.6754674642675259, "count": 1}

@@ -1,0 +1,1 @@
+{"symbol": "PYTHUSDT", "strategy": "cvd_momentum", "mfe_samples": [0.4453975585615299], "mae_samples": [2.654008578027048], "avg_mfe": 0.4453975585615299, "avg_mae": 2.654008578027048, "p75_mfe": 0.4453975585615299, "p25_mae": 2.654008578027048, "count": 1}

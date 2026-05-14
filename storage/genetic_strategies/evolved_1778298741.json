@@ -1,0 +1,137 @@
+[
+  {
+    "name": "evolved_708850",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 2.498,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.139,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.691,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.4668,
+    "generation": 8
+  },
+  {
+    "name": "evolved_708850",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 2.244,
+        "value2": 0.0
+      },
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 2.498,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.139,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.668,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.4668,
+    "generation": 7
+  },
+  {
+    "name": "evolved_713441",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 2.498,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.139,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.691,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.4668,
+    "generation": 8
+  },
+  {
+    "name": "evolved_713441",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.139,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.691,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.4668,
+    "generation": 9
+  },
+  {
+    "name": "evolved_717766",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 2.331,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.09,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 1.691,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 0.4668,
+    "generation": 8
+  }
+]

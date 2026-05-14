@@ -1,0 +1,1 @@
+{"symbol": "FIGHTUSDT", "strategy": "funding_rate_arb", "mfe_samples": [3.2252186588921297], "mae_samples": [0.0045553935860103865], "avg_mfe": 3.2252186588921297, "avg_mae": 0.0045553935860103865, "p75_mfe": 3.2252186588921297, "p25_mae": 0.0045553935860103865, "count": 1}

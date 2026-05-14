@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "created_at": "2026-05-02T14:35:05.092656+00:00",
+  "last_saved": "2026-05-10T10:13:27.618173+00:00",
+  "leverage": {
+    "current_max": 20,
+    "unlocked": false,
+    "unlock_date": null
+  },
+  "models": {
+    "last_trained": null,
+    "current_version": 0,
+    "best_accuracy": 0.0,
+    "total_training_cycles": 0
+  },
+  "capital": {
+    "paper_balance": 9565.897852662674,
+    "paper_initial": 10000.0,
+    "live_balance": 516.8,
+    "current": 10000.0,
+    "start": 1000.0
+  },
+  "trading": {
+    "paper_trade_count": 0,
+    "live_trade_count": 0
+  },
+  "session_id": null
+}

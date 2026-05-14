@@ -1,0 +1,1 @@
+{"symbol": "FIGHTUSDT", "strategy": "dual_momentum", "mfe_samples": [0.70374313193084], "mae_samples": [0.2158340378677361], "avg_mfe": 0.70374313193084, "avg_mae": 0.2158340378677361, "p75_mfe": 0.70374313193084, "p25_mae": 0.2158340378677361, "count": 1}

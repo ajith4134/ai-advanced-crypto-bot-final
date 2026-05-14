@@ -1,0 +1,125 @@
+[
+  {
+    "name": "evolved_106337",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.039,
+        "value2": 0.0
+      },
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.056,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 3.191,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.6443,
+    "generation": 2
+  },
+  {
+    "name": "evolved_123885",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.039,
+        "value2": 0.0
+      },
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.056,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 2.89,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.6443,
+    "generation": 4
+  },
+  {
+    "name": "evolved_123909",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.037,
+        "value2": 0.0
+      },
+      {
+        "indicator": "roc_10",
+        "operator": "<",
+        "value1": 6.14,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.6443,
+    "generation": 2
+  },
+  {
+    "name": "evolved_123909",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.039,
+        "value2": 0.0
+      },
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.06,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.6443,
+    "generation": 2
+  },
+  {
+    "name": "evolved_123909",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.039,
+        "value2": 0.0
+      },
+      {
+        "indicator": "bb_pct",
+        "operator": "<",
+        "value1": 0.058,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 3.323,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.6443,
+    "generation": 3
+  }
+]

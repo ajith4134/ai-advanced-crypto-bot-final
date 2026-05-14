@@ -1,0 +1,30 @@
+[
+  {
+    "cb_id": "CB3",
+    "ts": 1778405816.109185,
+    "state": "triggered",
+    "reason": "Conf drift: model avg=76.0% actual WR=20.3% (drift=55.7%)",
+    "action_taken": "Threshold recalibrated to 47.0%"
+  },
+  {
+    "cb_id": "CB8_cvd_momentum",
+    "ts": 1778405816.6513443,
+    "state": "triggered",
+    "reason": "Strategy 'cvd_momentum' WR=9.4% < 30%",
+    "action_taken": "Strategy suspended \u2014 flagged for review"
+  },
+  {
+    "cb_id": "CB8_dual_momentum",
+    "ts": 1778405816.8326344,
+    "state": "triggered",
+    "reason": "Strategy 'dual_momentum' WR=17.6% < 30%",
+    "action_taken": "Strategy suspended \u2014 flagged for review"
+  },
+  {
+    "cb_id": "CB10",
+    "ts": 1778405817.89766,
+    "state": "triggered",
+    "reason": "System resources: CPU=96% RAM=84%",
+    "action_taken": "Scan interval 600\u2192900s (cap=900s)"
+  }
+]

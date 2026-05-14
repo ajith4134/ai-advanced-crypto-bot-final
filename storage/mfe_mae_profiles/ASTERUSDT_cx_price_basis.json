@@ -1,0 +1,1 @@
+{"symbol": "ASTERUSDT", "strategy": "cx_price_basis", "mfe_samples": [0.05421009471312918], "mae_samples": [3.3956461553992225], "avg_mfe": 0.05421009471312918, "avg_mae": 3.3956461553992225, "p75_mfe": 0.05421009471312918, "p25_mae": 3.3956461553992225, "count": 1}

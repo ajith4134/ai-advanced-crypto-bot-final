@@ -1,0 +1,1019 @@
+{
+  "GEN-trend-parabolic_sar-1778349366112-1b725a": {
+    "genome_id": "GEN-trend-parabolic_sar-1778349366112-1b725a",
+    "strategy_name": "parabolic_sar",
+    "species": "trend",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.333
+      }
+    },
+    "n_trades": 3,
+    "win_rate": 0.3333333333333333,
+    "avg_pnl_pct": -11.81150467991251,
+    "max_drawdown_pct": -11.81150467991251,
+    "sharpe": 0.0,
+    "trust_score": 0.3333333333333333,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.333
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.112220+00:00",
+    "last_active": "2026-05-10T09:37:06.874050+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-unknown-funding_rate_arb-1778349366112-753cd0": {
+    "genome_id": "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+    "strategy_name": "funding_rate_arb",
+    "species": "unknown",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.5
+      }
+    },
+    "n_trades": 5,
+    "win_rate": 0.6,
+    "avg_pnl_pct": 16.981853078727433,
+    "max_drawdown_pct": 16.981853078727433,
+    "sharpe": 0.0,
+    "trust_score": 0.6,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.6
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.112220+00:00",
+    "last_active": "2026-05-10T09:37:06.892936+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-unknown-cx_price_basis-1778349366130-d337a3": {
+    "genome_id": "GEN-unknown-cx_price_basis-1778349366130-d337a3",
+    "strategy_name": "cx_price_basis",
+    "species": "unknown",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.4
+      }
+    },
+    "n_trades": 5,
+    "win_rate": 0.4,
+    "avg_pnl_pct": -17.901026761033382,
+    "max_drawdown_pct": -17.901026761033382,
+    "sharpe": 0.0,
+    "trust_score": 0.4,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.4
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.130715+00:00",
+    "last_active": "2026-05-10T09:37:06.909115+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-momentum-roc_momentum-1778349366130-d0f099": {
+    "genome_id": "GEN-momentum-roc_momentum-1778349366130-d0f099",
+    "strategy_name": "roc_momentum",
+    "species": "momentum",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.5
+      }
+    },
+    "n_trades": 10,
+    "win_rate": 0.5,
+    "avg_pnl_pct": 1.410052489347872,
+    "max_drawdown_pct": -3.5,
+    "sharpe": 0.0,
+    "trust_score": 0.5,
+    "robustness_score": 0.4997499999999999,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.167,
+      "bull": 1.0
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.130715+00:00",
+    "last_active": "2026-05-10T09:37:06.924202+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-momentum-cvd_momentum-1778349366143-a8b36a": {
+    "genome_id": "GEN-momentum-cvd_momentum-1778349366143-a8b36a",
+    "strategy_name": "cvd_momentum",
+    "species": "momentum",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.143
+      }
+    },
+    "n_trades": 14,
+    "win_rate": 0.14285714285714285,
+    "avg_pnl_pct": -13.041873649916754,
+    "max_drawdown_pct": -13.041873649916754,
+    "sharpe": 0.0,
+    "trust_score": 0.14285714285714285,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.143
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.143182+00:00",
+    "last_active": "2026-05-10T09:37:06.952360+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-momentum-dual_momentum-1778349366146-c601c9": {
+    "genome_id": "GEN-momentum-dual_momentum-1778349366146-c601c9",
+    "strategy_name": "dual_momentum",
+    "species": "momentum",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.3
+      }
+    },
+    "n_trades": 11,
+    "win_rate": 0.2727272727272727,
+    "avg_pnl_pct": -6.945566426571954,
+    "max_drawdown_pct": -6.945566426571954,
+    "sharpe": 0.0,
+    "trust_score": 0.3,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.273
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.146224+00:00",
+    "last_active": "2026-05-10T09:37:06.964433+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-trend-macd_trend-1778349366154-dba663": {
+    "genome_id": "GEN-trend-macd_trend-1778349366154-dba663",
+    "strategy_name": "macd_trend",
+    "species": "trend",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.0
+      }
+    },
+    "n_trades": 10,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -12.271110949894231,
+    "max_drawdown_pct": -12.271110949894231,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.0
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.154222+00:00",
+    "last_active": "2026-05-10T05:32:13.391424+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-trend-adx_di-1778349366161-13a18c": {
+    "genome_id": "GEN-trend-adx_di-1778349366161-13a18c",
+    "strategy_name": "adx_di",
+    "species": "trend",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.0
+      }
+    },
+    "n_trades": 2,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -6.927462012027316,
+    "max_drawdown_pct": -6.927462012027316,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.0
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.161289+00:00",
+    "last_active": "2026-05-10T09:37:07.004696+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-volume-obv_divergence-1778349366177-1b8667": {
+    "genome_id": "GEN-volume-obv_divergence-1778349366177-1b8667",
+    "strategy_name": "obv_divergence",
+    "species": "volume",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.0
+      }
+    },
+    "n_trades": 3,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -6.391515417870077,
+    "max_drawdown_pct": -6.391515417870077,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.0
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.177242+00:00",
+    "last_active": "2026-05-10T09:37:07.024831+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-unknown-funding_rate_arb-1778350830793-b0298a": {
+    "genome_id": "GEN-unknown-funding_rate_arb-1778350830793-b0298a",
+    "strategy_name": "funding_rate_arb",
+    "species": "unknown",
+    "generation": 1,
+    "parent_genome_id": "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.533951758775307
+      },
+      "exit": {
+        "trail_pct": 0.47761695795884185,
+        "tp_atr_mult": 1.9510173519494134,
+        "sl_atr_mult": 1.1868358184555605
+      },
+      "risk": {
+        "max_position_pct": 0.10943820105360898,
+        "leverage_cap": 4
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          0
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.49874448289303275
+      }
+    },
+    "n_trades": 5,
+    "win_rate": 0.6,
+    "avg_pnl_pct": 16.981853078727433,
+    "max_drawdown_pct": 16.981853078727433,
+    "sharpe": 0.0,
+    "trust_score": 0.25,
+    "robustness_score": 0.35,
+    "anti_fragility_score": 0.35,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.6
+    },
+    "status": "sandbox",
+    "created_at": "2026-05-09T18:20:30.793778+00:00",
+    "last_active": "2026-05-10T07:43:12.618445+00:00",
+    "mutation_history": [
+      {
+        "op": "mutate",
+        "ts": "2026-05-09T18:20:30.793778+00:00",
+        "parent_id": "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+        "intensity": 0.2,
+        "requested_by": "integration_test",
+        "reason": "check"
+      }
+    ],
+    "failure_signature": {},
+    "tags": [
+      "mutated"
+    ]
+  },
+  "GEN-unknown-funding_rate_arb_x_funding_rate_arb-1778350830793-8bbc1e": {
+    "genome_id": "GEN-unknown-funding_rate_arb_x_funding_rate_arb-1778350830793-8bbc1e",
+    "strategy_name": "funding_rate_arb_x_funding_rate_arb",
+    "species": "unknown",
+    "generation": 1,
+    "parent_genome_id": "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+    "crossbreed_parents": [
+      "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+      "GEN-momentum-cvd_momentum-1778349366143-a8b36a"
+    ],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.4206666666666667
+      }
+    },
+    "n_trades": 0,
+    "win_rate": 0.0,
+    "avg_pnl_pct": 0.0,
+    "max_drawdown_pct": 0.0,
+    "sharpe": 0.0,
+    "trust_score": 0.1607142857142857,
+    "robustness_score": 0.35,
+    "anti_fragility_score": 0.35,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {},
+    "status": "sandbox",
+    "created_at": "2026-05-09T18:20:30.793778+00:00",
+    "last_active": "2026-05-09T18:20:30.793778+00:00",
+    "mutation_history": [
+      {
+        "op": "crossbreed",
+        "ts": "2026-05-09T18:20:30.793778+00:00",
+        "parents": [
+          "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+          "GEN-momentum-cvd_momentum-1778349366143-a8b36a"
+        ],
+        "entry_donor": "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+        "risk_donor": "GEN-unknown-funding_rate_arb-1778349366112-753cd0",
+        "weight_a": 0.7777777777777779,
+        "requested_by": "integration_test",
+        "reason": "check"
+      }
+    ],
+    "failure_signature": {},
+    "tags": [
+      "crossbred",
+      "hybrid_of_unknown+momentum",
+      "species_compat:neutral"
+    ]
+  },
+  "GEN-pattern-candlestick_pattern-1778352766372-7b754f": {
+    "genome_id": "GEN-pattern-candlestick_pattern-1778352766372-7b754f",
+    "strategy_name": "candlestick_pattern",
+    "species": "pattern",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          18
+        ]
+      },
+      "regime_prefs": {
+        "bull": 0.0
+      }
+    },
+    "n_trades": 3,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -3.5529231857050547,
+    "max_drawdown_pct": -5.052009144652737,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "bull": 0.0
+    },
+    "status": "active",
+    "created_at": "2026-05-09T18:52:46.372371+00:00",
+    "last_active": "2026-05-10T09:37:07.034899+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-trend-macd_trend-1778352767801-776931": {
+    "genome_id": "GEN-trend-macd_trend-1778352767801-776931",
+    "strategy_name": "macd_trend",
+    "species": "trend",
+    "generation": 1,
+    "parent_genome_id": "GEN-trend-macd_trend-1778349366154-dba663",
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.6549137018177678
+      },
+      "exit": {
+        "trail_pct": 0.43873664089819386,
+        "tp_atr_mult": 1.8482934096216366,
+        "sl_atr_mult": 1.0762412636327696
+      },
+      "risk": {
+        "max_position_pct": 0.09185303308775009,
+        "leverage_cap": 4
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.07489982448944721
+      }
+    },
+    "n_trades": 10,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -12.271110949894231,
+    "max_drawdown_pct": -12.271110949894231,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.35,
+    "anti_fragility_score": 0.35,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.0
+    },
+    "status": "sandbox",
+    "created_at": "2026-05-09T18:52:47.801852+00:00",
+    "last_active": "2026-05-10T09:37:06.994651+00:00",
+    "mutation_history": [
+      {
+        "op": "mutate",
+        "ts": "2026-05-09T18:52:47.801852+00:00",
+        "parent_id": "GEN-trend-macd_trend-1778349366154-dba663",
+        "intensity": 0.2,
+        "requested_by": "integration_test",
+        "reason": "check"
+      }
+    ],
+    "failure_signature": {},
+    "tags": [
+      "mutated"
+    ]
+  },
+  "GEN-momentum-roc_momentum_x_roc_momentum-1778352767814-3da6ba": {
+    "genome_id": "GEN-momentum-roc_momentum_x_roc_momentum-1778352767814-3da6ba",
+    "strategy_name": "roc_momentum_x_roc_momentum",
+    "species": "momentum",
+    "generation": 1,
+    "parent_genome_id": "GEN-momentum-roc_momentum-1778349366130-d0f099",
+    "crossbreed_parents": [
+      "GEN-trend-macd_trend-1778349366154-dba663",
+      "GEN-momentum-roc_momentum-1778349366130-d0f099"
+    ],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.499001996007984
+      }
+    },
+    "n_trades": 0,
+    "win_rate": 0.0,
+    "avg_pnl_pct": 0.0,
+    "max_drawdown_pct": 0.0,
+    "sharpe": 0.0,
+    "trust_score": 0.125,
+    "robustness_score": 0.35,
+    "anti_fragility_score": 0.35,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {},
+    "status": "sandbox",
+    "created_at": "2026-05-09T18:52:47.813851+00:00",
+    "last_active": "2026-05-09T18:52:47.813851+00:00",
+    "mutation_history": [
+      {
+        "op": "crossbreed",
+        "ts": "2026-05-09T18:52:47.814852+00:00",
+        "parents": [
+          "GEN-trend-macd_trend-1778349366154-dba663",
+          "GEN-momentum-roc_momentum-1778349366130-d0f099"
+        ],
+        "entry_donor": "GEN-momentum-roc_momentum-1778349366130-d0f099",
+        "risk_donor": "GEN-momentum-roc_momentum-1778349366130-d0f099",
+        "weight_a": 0.001996007984031936,
+        "requested_by": "integration_test",
+        "reason": "check"
+      }
+    ],
+    "failure_signature": {},
+    "tags": [
+      "crossbred",
+      "hybrid_of_trend+momentum",
+      "species_compat:compatible",
+      "fitness_ceiling_bonus:0.20"
+    ]
+  },
+  "GEN-trend-macd_trend-1778353048612-e3d5ec": {
+    "genome_id": "GEN-trend-macd_trend-1778353048612-e3d5ec",
+    "strategy_name": "macd_trend",
+    "species": "trend",
+    "generation": 1,
+    "parent_genome_id": "GEN-trend-macd_trend-1778349366154-dba663",
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.4808613860399696
+      },
+      "exit": {
+        "trail_pct": 0.5235709486538299,
+        "tp_atr_mult": 1.8100908723261606,
+        "sl_atr_mult": 1.1854149789699746
+      },
+      "risk": {
+        "max_position_pct": 0.10529506165960144,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.05
+      }
+    },
+    "n_trades": 10,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -12.271110949894231,
+    "max_drawdown_pct": -12.271110949894231,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.35,
+    "anti_fragility_score": 0.35,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "high_volatility": 0.0
+    },
+    "status": "sandbox",
+    "created_at": "2026-05-09T18:57:28.612975+00:00",
+    "last_active": "2026-05-10T07:43:12.637238+00:00",
+    "mutation_history": [
+      {
+        "op": "mutate",
+        "ts": "2026-05-09T18:57:28.612975+00:00",
+        "parent_id": "GEN-trend-macd_trend-1778349366154-dba663",
+        "intensity": 0.2,
+        "requested_by": "integration_test",
+        "reason": "check"
+      }
+    ],
+    "failure_signature": {},
+    "tags": [
+      "mutated"
+    ]
+  },
+  "GEN-momentum-roc_momentum_x_roc_momentum-1778353048637-586e07": {
+    "genome_id": "GEN-momentum-roc_momentum_x_roc_momentum-1778353048637-586e07",
+    "strategy_name": "roc_momentum_x_roc_momentum",
+    "species": "momentum",
+    "generation": 1,
+    "parent_genome_id": "GEN-momentum-roc_momentum-1778349366130-d0f099",
+    "crossbreed_parents": [
+      "GEN-trend-macd_trend-1778349366154-dba663",
+      "GEN-momentum-roc_momentum-1778349366130-d0f099"
+    ],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "high_volatility": 0.499001996007984
+      }
+    },
+    "n_trades": 0,
+    "win_rate": 0.0,
+    "avg_pnl_pct": 0.0,
+    "max_drawdown_pct": 0.0,
+    "sharpe": 0.0,
+    "trust_score": 0.125,
+    "robustness_score": 0.39375,
+    "anti_fragility_score": 0.35,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {},
+    "status": "sandbox",
+    "created_at": "2026-05-09T18:57:28.637807+00:00",
+    "last_active": "2026-05-09T18:57:28.637807+00:00",
+    "mutation_history": [
+      {
+        "op": "crossbreed",
+        "ts": "2026-05-09T18:57:28.637807+00:00",
+        "parents": [
+          "GEN-trend-macd_trend-1778349366154-dba663",
+          "GEN-momentum-roc_momentum-1778349366130-d0f099"
+        ],
+        "entry_donor": "GEN-momentum-roc_momentum-1778349366130-d0f099",
+        "risk_donor": "GEN-momentum-roc_momentum-1778349366130-d0f099",
+        "weight_a": 0.001996007984031936,
+        "requested_by": "integration_test",
+        "reason": "check"
+      }
+    ],
+    "failure_signature": {},
+    "tags": [
+      "crossbred",
+      "hybrid_of_trend+momentum",
+      "species_compat:compatible",
+      "fitness_ceiling_bonus:0.20"
+    ]
+  },
+  "GEN-pattern-chart_pattern-1778395911479-a1a664": {
+    "genome_id": "GEN-pattern-chart_pattern-1778395911479-a1a664",
+    "strategy_name": "chart_pattern",
+    "species": "pattern",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          0
+        ]
+      },
+      "regime_prefs": {
+        "bull": 0.0
+      }
+    },
+    "n_trades": 1,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -7.749157245285729,
+    "max_drawdown_pct": -7.749157245285729,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "bull": 0.0
+    },
+    "status": "active",
+    "created_at": "2026-05-10T06:51:51.479479+00:00",
+    "last_active": "2026-05-10T09:37:07.063069+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  },
+  "GEN-mean_reversion-mfi_divergence-1778405827075-9cd78b": {
+    "genome_id": "GEN-mean_reversion-mfi_divergence-1778405827075-9cd78b",
+    "strategy_name": "mfi_divergence",
+    "species": "mean_reversion",
+    "generation": 0,
+    "parent_genome_id": null,
+    "crossbreed_parents": [],
+    "genes": {
+      "entry": {
+        "signal_threshold": 0.55
+      },
+      "exit": {
+        "trail_pct": 0.5,
+        "tp_atr_mult": 2.0,
+        "sl_atr_mult": 1.0
+      },
+      "risk": {
+        "max_position_pct": 0.1,
+        "leverage_cap": 5
+      },
+      "market_filters": [],
+      "timing": {
+        "preferred_hour_buckets": [
+          6
+        ]
+      },
+      "regime_prefs": {
+        "bull": 0.0
+      }
+    },
+    "n_trades": 1,
+    "win_rate": 0.0,
+    "avg_pnl_pct": -5.6200678265999375,
+    "max_drawdown_pct": -5.6200678265999375,
+    "sharpe": 0.0,
+    "trust_score": 0.0,
+    "robustness_score": 0.5,
+    "anti_fragility_score": 0.5,
+    "overfitting_risk_score": 0.5,
+    "confidence_calibration_score": 0.5,
+    "regime_compatibility": {
+      "bull": 0.0
+    },
+    "status": "active",
+    "created_at": "2026-05-10T09:37:07.075369+00:00",
+    "last_active": "2026-05-10T09:37:07.087434+00:00",
+    "mutation_history": [],
+    "failure_signature": {},
+    "tags": [
+      "seeded_v1"
+    ]
+  }
+}

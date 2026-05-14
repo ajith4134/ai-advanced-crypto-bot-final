@@ -1,0 +1,141 @@
+# ============================================================
+# ADVANCED AI CRYPTO TRADING BOT - REQUIREMENTS
+# ============================================================
+
+# --- Core ---
+python-binance==1.0.19
+unicorn-binance-websocket-api==2.13.0
+requests>=2.32.4
+aiohttp>=3.9.0
+websockets>=14.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+schedule>=1.2.0
+APScheduler>=3.10.0
+
+# --- Data & Math ---
+# IMPORTANT: Keep numpy pinned to 1.26.x — numpy 2.x breaks shap, riskfolio,
+# numba, and produces torch/stable_baselines3 warnings. Do NOT upgrade.
+numpy==1.26.4
+pandas==2.2.1
+scipy==1.13.0
+statsmodels>=0.14.1
+
+# --- Technical Analysis ---
+TA-Lib
+# pandas-ta: GitHub repo deleted by author — all indicators (CMF, Keltner,
+# Donchian, Ichimoku, SuperTrend) are now implemented natively in
+# analysis/indicators.py and strategies/trend/trend_strategies.py
+
+# --- Signal Processing ---
+PyWavelets==1.6.0
+filterpy==1.4.5
+
+# --- Machine Learning ---
+scikit-learn>=1.4.2
+xgboost==2.0.3
+lightgbm==4.3.0
+catboost==1.2.3
+
+# --- Deep Learning ---
+torch==2.2.2
+torchvision==0.17.2
+pytorch-lightning==2.2.1
+
+# --- Time Series Models ---
+neuralforecast==1.7.2
+statsforecast==1.7.3
+
+# --- Reinforcement Learning ---
+stable-baselines3==2.3.0
+gymnasium==0.29.1
+FinRL==0.3.7
+
+# --- Meta Learning ---
+# learn2learn incompatible with Python 3.11 (longintrepr.h removed) — MAML uses native PyTorch
+
+# --- Hidden Markov Models ---
+hmmlearn==0.3.2
+
+# --- Genetic Algorithms / Symbolic Regression ---
+deap==1.4.1
+gplearn==0.4.3
+
+# --- Online / Incremental Learning ---
+# Used by ml/online_direction_learner.py (LogisticRegression + SGD per-trade updates)
+# Pinned to 0.21.2 — river 0.22+ requires numpy>=2.3.4 which breaks shap/riskfolio
+river==0.21.2
+
+# --- Portfolio Optimization ---
+PyPortfolioOpt==1.5.5
+# riskfolio-lib 6.1.1 breaks with scipy>=1.15 (removed _lazywhere).
+# Pin scipy to 1.13.0 (above) to keep this working.
+riskfolio-lib==6.1.1
+
+# --- NLP / Sentiment ---
+transformers==4.40.0
+torchaudio==2.2.2
+nltk==3.8.1
+textblob==0.18.0
+vaderSentiment==3.3.2
+newspaper3k==0.2.8
+# newspaper3k requires lxml_html_clean (split from lxml in newer versions)
+lxml_html_clean
+feedparser==6.0.11
+tweepy==4.14.0
+praw==7.7.1
+
+# --- On-Chain / Crypto Data ---
+pycoingecko==3.1.0
+cryptocmd==0.6.4
+
+# --- Graph Neural Networks ---
+torch-geometric==2.5.2
+
+# --- Explainable AI ---
+shap==0.45.0
+lime==0.2.0.1
+
+# --- Database ---
+SQLAlchemy==2.0.29
+alembic==1.13.1
+
+# --- Dashboard ---
+dash==2.17.0
+dash-bootstrap-components==1.6.0
+plotly==5.21.0
+dash-daq==0.5.0
+
+# --- Causal Inference ---
+# WARNING: dowhy 0.14 requires numpy>2.0 AND upgrades pandas to 3.x.
+# This BREAKS: shap, pyportfolioopt, riskfolio, fugue (all need numpy<2 / pandas<3).
+# dowhy is INCOMPATIBLE with the rest of this stack.
+# DO NOT add dowhy to a pip install -r run.
+# If causal inference is needed, use a separate venv.
+# dowhy   <-- intentionally commented out
+
+# --- Topological Data Analysis ---
+# Used by analysis/advanced_math.py
+ripser
+
+# --- Neural ODE (continuous dynamics model) ---
+# Used by ml/models/neural_ode.py
+torchdiffeq
+
+# --- Claude API (LLM Analyst) ---
+# Used by meta_ai/llm_analyst.py — requires ANTHROPIC_API_KEY in .env
+anthropic
+
+# --- Telegram ---
+python-telegram-bot==21.1.1
+
+# --- Utilities ---
+colorama==0.4.6
+tqdm==4.66.2
+psutil==5.9.8
+humanize==4.9.0
+tabulate==0.9.0
+python-dateutil==2.9.0
+pytz==2024.1
+joblib==1.4.0
+numba>=0.59.1

@@ -1,0 +1,1376 @@
+{
+  "AGENT-strategy_specialist-1778320510837-ddd540": {
+    "agent_id": "AGENT-strategy_specialist-1778320510837-ddd540",
+    "kind": "strategy_specialist",
+    "name": "specialist_unknown",
+    "specialization": {
+      "strategy": "unknown"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "unknown"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": [
+        "AGENT-strategy_specialist-1778352766242-a3a22d",
+        "AGENT-strategy_specialist-1778352766254-0f36ea",
+        "AGENT-strategy_specialist-1778352766267-68bac7"
+      ]
+    },
+    "status": "active",
+    "created_at": "2026-05-09T09:55:10.837354+00:00",
+    "last_active": "2026-05-09T09:55:10.837354+00:00"
+  },
+  "AGENT-risk_guardian-1778320510838-28d9a3": {
+    "agent_id": "AGENT-risk_guardian-1778320510838-28d9a3",
+    "kind": "risk_guardian",
+    "name": "risk_guardian_alpha",
+    "specialization": {
+      "role": "portfolio_risk"
+    },
+    "goals": [
+      "prevent catastrophic drawdown",
+      "veto trades during crowded portfolio"
+    ],
+    "beliefs": {
+      "max_heat_threshold": 0.85,
+      "max_dd_threshold": 0.2
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.85,
+      "patience": 0.7,
+      "contrarianism": 0.4,
+      "conviction_strength": 0.7
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T09:55:10.838354+00:00",
+    "last_active": "2026-05-09T09:55:10.838354+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366201-f2f0a0": {
+    "agent_id": "AGENT-strategy_specialist-1778349366201-f2f0a0",
+    "kind": "strategy_specialist",
+    "name": "specialist_adx_di",
+    "specialization": {
+      "strategy": "adx_di"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "adx_di"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.201682+00:00",
+    "last_active": "2026-05-09T17:56:06.201682+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366201-5937f4": {
+    "agent_id": "AGENT-strategy_specialist-1778349366201-5937f4",
+    "kind": "strategy_specialist",
+    "name": "specialist_cvd_momentum",
+    "specialization": {
+      "strategy": "cvd_momentum"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "cvd_momentum"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.201682+00:00",
+    "last_active": "2026-05-09T17:56:06.201682+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366201-7616bf": {
+    "agent_id": "AGENT-strategy_specialist-1778349366201-7616bf",
+    "kind": "strategy_specialist",
+    "name": "specialist_cx_price_basis",
+    "specialization": {
+      "strategy": "cx_price_basis"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "cx_price_basis"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": [
+        "AGENT-strategy_specialist-1778353675747-b47c19",
+        "AGENT-strategy_specialist-1778353675773-48c332",
+        "AGENT-strategy_specialist-1778353675789-289006"
+      ]
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.201682+00:00",
+    "last_active": "2026-05-09T17:56:06.201682+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366201-f541f7": {
+    "agent_id": "AGENT-strategy_specialist-1778349366201-f541f7",
+    "kind": "strategy_specialist",
+    "name": "specialist_dual_momentum",
+    "specialization": {
+      "strategy": "dual_momentum"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "dual_momentum"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.201682+00:00",
+    "last_active": "2026-05-09T17:56:06.201682+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366209-4937f0": {
+    "agent_id": "AGENT-strategy_specialist-1778349366209-4937f0",
+    "kind": "strategy_specialist",
+    "name": "specialist_funding_rate_arb",
+    "specialization": {
+      "strategy": "funding_rate_arb"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "funding_rate_arb"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.209684+00:00",
+    "last_active": "2026-05-09T17:56:06.209684+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366211-f1b58a": {
+    "agent_id": "AGENT-strategy_specialist-1778349366211-f1b58a",
+    "kind": "strategy_specialist",
+    "name": "specialist_macd_trend",
+    "specialization": {
+      "strategy": "macd_trend"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "macd_trend"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.211405+00:00",
+    "last_active": "2026-05-09T17:56:06.211405+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366214-575739": {
+    "agent_id": "AGENT-strategy_specialist-1778349366214-575739",
+    "kind": "strategy_specialist",
+    "name": "specialist_obv_divergence",
+    "specialization": {
+      "strategy": "obv_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "obv_divergence"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": [
+        "AGENT-strategy_specialist-1778350829293-86bd07",
+        "AGENT-strategy_specialist-1778350829301-bb6de3",
+        "AGENT-strategy_specialist-1778350829301-2d2d3d"
+      ]
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.214845+00:00",
+    "last_active": "2026-05-09T17:56:06.214845+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366214-0a2872": {
+    "agent_id": "AGENT-strategy_specialist-1778349366214-0a2872",
+    "kind": "strategy_specialist",
+    "name": "specialist_parabolic_sar",
+    "specialization": {
+      "strategy": "parabolic_sar"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "parabolic_sar"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.214845+00:00",
+    "last_active": "2026-05-09T17:56:06.214845+00:00"
+  },
+  "AGENT-strategy_specialist-1778349366214-659ea8": {
+    "agent_id": "AGENT-strategy_specialist-1778349366214-659ea8",
+    "kind": "strategy_specialist",
+    "name": "specialist_roc_momentum",
+    "specialization": {
+      "strategy": "roc_momentum"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "roc_momentum"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.214845+00:00",
+    "last_active": "2026-05-09T17:56:06.214845+00:00"
+  },
+  "AGENT-regime_specialist-1778349366223-18af19": {
+    "agent_id": "AGENT-regime_specialist-1778349366223-18af19",
+    "kind": "regime_specialist",
+    "name": "regime_high_volatility",
+    "specialization": {
+      "regime": "high_volatility"
+    },
+    "goals": [
+      "detect regime continuation vs transition",
+      "advise capital allocation per regime"
+    ],
+    "beliefs": {
+      "specialty_regime": "high_volatility"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T17:56:06.223058+00:00",
+    "last_active": "2026-05-09T17:56:06.223058+00:00"
+  },
+  "AGENT-strategy_specialist-1778350829293-86bd07": {
+    "agent_id": "AGENT-strategy_specialist-1778350829293-86bd07",
+    "kind": "strategy_specialist",
+    "name": "specialist_obv_divergence_clone",
+    "specialization": {
+      "strategy": "obv_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "obv_divergence",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_reset",
+          "ts": "2026-05-09T18:20:29.293714+00:00"
+        }
+      ]
+    },
+    "confidence": 0.4,
+    "trust_score": 0.7941088679053511,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 15,
+      "correct_decisions": 15,
+      "avg_pnl_attributed": 2.0,
+      "last_outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778349366214-575739",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:20:29.293714+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "trust_ewma_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:20:29.293714+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": [
+        "AGENT-strategy_specialist-1778353047415-a6d911",
+        "AGENT-strategy_specialist-1778353047436-1b118f",
+        "AGENT-strategy_specialist-1778353047463-c7ffc6"
+      ]
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:20:29.293714+00:00",
+    "last_active": "2026-05-09T18:20:29.293714+00:00"
+  },
+  "AGENT-strategy_specialist-1778350829301-bb6de3": {
+    "agent_id": "AGENT-strategy_specialist-1778350829301-bb6de3",
+    "kind": "strategy_specialist",
+    "name": "specialist_obv_divergence_clone",
+    "specialization": {
+      "strategy": "obv_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "obv_divergence"
+    },
+    "confidence": 0.4,
+    "trust_score": 0.35,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778349366214-575739",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:20:29.301749+00:00",
+          "requested_by": "integration_test",
+          "reason": "check"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:20:29.301749+00:00",
+          "requested_by": "integration_test",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:20:29.301749+00:00",
+    "last_active": "2026-05-09T18:20:29.301749+00:00"
+  },
+  "AGENT-strategy_specialist-1778350829301-2d2d3d": {
+    "agent_id": "AGENT-strategy_specialist-1778350829301-2d2d3d",
+    "kind": "strategy_specialist",
+    "name": "specialist_obv_divergence_clone",
+    "specialization": {
+      "strategy": "obv_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "obv_divergence",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_zero",
+          "ts": "2026-05-09T18:20:29.301749+00:00"
+        }
+      ]
+    },
+    "confidence": 0.4,
+    "trust_score": 0.0,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778349366214-575739",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:20:29.301749+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "zero_alloc_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:20:29.317371+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:20:29.301749+00:00",
+    "last_active": "2026-05-09T18:20:29.317371+00:00"
+  },
+  "AGENT-regime_specialist-1778351478495-c05ada": {
+    "agent_id": "AGENT-regime_specialist-1778351478495-c05ada",
+    "kind": "regime_specialist",
+    "name": "regime_bull",
+    "specialization": {
+      "regime": "bull"
+    },
+    "goals": [
+      "detect regime continuation vs transition",
+      "advise capital allocation per regime"
+    ],
+    "beliefs": {
+      "specialty_regime": "bull"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T18:31:18.495836+00:00",
+    "last_active": "2026-05-09T18:31:18.495836+00:00"
+  },
+  "AGENT-strategy_specialist-1778352766236-9abd27": {
+    "agent_id": "AGENT-strategy_specialist-1778352766236-9abd27",
+    "kind": "strategy_specialist",
+    "name": "specialist_candlestick_pattern",
+    "specialization": {
+      "strategy": "candlestick_pattern"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "candlestick_pattern"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-09T18:52:46.236711+00:00",
+    "last_active": "2026-05-09T18:52:46.236711+00:00"
+  },
+  "AGENT-strategy_specialist-1778352766242-a3a22d": {
+    "agent_id": "AGENT-strategy_specialist-1778352766242-a3a22d",
+    "kind": "strategy_specialist",
+    "name": "specialist_unknown_clone",
+    "specialization": {
+      "strategy": "unknown"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "unknown",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_reset",
+          "ts": "2026-05-09T18:52:46.249712+00:00"
+        }
+      ]
+    },
+    "confidence": 0.4,
+    "trust_score": 0.7941088679053511,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 15,
+      "correct_decisions": 15,
+      "avg_pnl_attributed": 2.0,
+      "last_outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778320510837-ddd540",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:52:46.242712+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "trust_ewma_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:52:46.249712+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:52:46.242712+00:00",
+    "last_active": "2026-05-09T18:52:46.249712+00:00"
+  },
+  "AGENT-strategy_specialist-1778352766254-0f36ea": {
+    "agent_id": "AGENT-strategy_specialist-1778352766254-0f36ea",
+    "kind": "strategy_specialist",
+    "name": "specialist_unknown_clone",
+    "specialization": {
+      "strategy": "unknown"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "unknown"
+    },
+    "confidence": 0.4,
+    "trust_score": 0.35,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778320510837-ddd540",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:52:46.254996+00:00",
+          "requested_by": "integration_test",
+          "reason": "check"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:52:46.260995+00:00",
+          "requested_by": "integration_test",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:52:46.254996+00:00",
+    "last_active": "2026-05-09T18:52:46.260995+00:00"
+  },
+  "AGENT-strategy_specialist-1778352766267-68bac7": {
+    "agent_id": "AGENT-strategy_specialist-1778352766267-68bac7",
+    "kind": "strategy_specialist",
+    "name": "specialist_unknown_clone",
+    "specialization": {
+      "strategy": "unknown"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "unknown",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_zero",
+          "ts": "2026-05-09T18:52:46.272768+00:00"
+        }
+      ]
+    },
+    "confidence": 0.4,
+    "trust_score": 0.0,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778320510837-ddd540",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:52:46.267771+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "zero_alloc_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:52:46.273770+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:52:46.267771+00:00",
+    "last_active": "2026-05-09T18:52:46.273770+00:00"
+  },
+  "AGENT-strategy_specialist-1778353047415-a6d911": {
+    "agent_id": "AGENT-strategy_specialist-1778353047415-a6d911",
+    "kind": "strategy_specialist",
+    "name": "specialist_obv_divergence_clone_clone",
+    "specialization": {
+      "strategy": "obv_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "obv_divergence",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_reset",
+          "ts": "2026-05-09T18:20:29.293714+00:00"
+        },
+        {
+          "delta": -1.0,
+          "reason": "integration_test_reset",
+          "ts": "2026-05-09T18:57:27.436176+00:00"
+        }
+      ]
+    },
+    "confidence": 0.32000000000000006,
+    "trust_score": 0.7941088679053511,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 15,
+      "correct_decisions": 15,
+      "avg_pnl_attributed": 2.0,
+      "last_outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778350829293-86bd07",
+      "generation": 2,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:57:27.415147+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "trust_ewma_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:57:27.436176+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:57:27.415147+00:00",
+    "last_active": "2026-05-09T18:57:27.436176+00:00"
+  },
+  "AGENT-strategy_specialist-1778353047436-1b118f": {
+    "agent_id": "AGENT-strategy_specialist-1778353047436-1b118f",
+    "kind": "strategy_specialist",
+    "name": "specialist_obv_divergence_clone_clone",
+    "specialization": {
+      "strategy": "obv_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "obv_divergence",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_reset",
+          "ts": "2026-05-09T18:20:29.293714+00:00"
+        }
+      ]
+    },
+    "confidence": 0.32000000000000006,
+    "trust_score": 0.5558762075337457,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778350829293-86bd07",
+      "generation": 2,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:57:27.436176+00:00",
+          "requested_by": "integration_test",
+          "reason": "check"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:57:27.454739+00:00",
+          "requested_by": "integration_test",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:57:27.436176+00:00",
+    "last_active": "2026-05-09T18:57:27.454739+00:00"
+  },
+  "AGENT-strategy_specialist-1778353047463-c7ffc6": {
+    "agent_id": "AGENT-strategy_specialist-1778353047463-c7ffc6",
+    "kind": "strategy_specialist",
+    "name": "specialist_obv_divergence_clone_clone",
+    "specialization": {
+      "strategy": "obv_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "obv_divergence",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_reset",
+          "ts": "2026-05-09T18:20:29.293714+00:00"
+        },
+        {
+          "delta": -1.0,
+          "reason": "integration_test_zero",
+          "ts": "2026-05-09T18:57:27.469223+00:00"
+        }
+      ]
+    },
+    "confidence": 0.32000000000000006,
+    "trust_score": 0.0,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778350829293-86bd07",
+      "generation": 2,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T18:57:27.463740+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "zero_alloc_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T18:57:27.469223+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T18:57:27.463740+00:00",
+    "last_active": "2026-05-09T18:57:27.469223+00:00"
+  },
+  "AGENT-strategy_specialist-1778353675747-b47c19": {
+    "agent_id": "AGENT-strategy_specialist-1778353675747-b47c19",
+    "kind": "strategy_specialist",
+    "name": "specialist_cx_price_basis_clone",
+    "specialization": {
+      "strategy": "cx_price_basis"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "cx_price_basis",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_reset",
+          "ts": "2026-05-09T19:07:55.759905+00:00"
+        }
+      ]
+    },
+    "confidence": 0.4,
+    "trust_score": 0.7941088679053511,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 15,
+      "correct_decisions": 15,
+      "avg_pnl_attributed": 2.0,
+      "last_outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778349366201-7616bf",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T19:07:55.747640+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "trust_ewma_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T19:07:55.760900+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T19:07:55.747640+00:00",
+    "last_active": "2026-05-09T19:07:55.760900+00:00"
+  },
+  "AGENT-strategy_specialist-1778353675773-48c332": {
+    "agent_id": "AGENT-strategy_specialist-1778353675773-48c332",
+    "kind": "strategy_specialist",
+    "name": "specialist_cx_price_basis_clone",
+    "specialization": {
+      "strategy": "cx_price_basis"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "cx_price_basis"
+    },
+    "confidence": 0.4,
+    "trust_score": 0.35,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778349366201-7616bf",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T19:07:55.773902+00:00",
+          "requested_by": "integration_test",
+          "reason": "check"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T19:07:55.781902+00:00",
+          "requested_by": "integration_test",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T19:07:55.773902+00:00",
+    "last_active": "2026-05-09T19:07:55.781902+00:00"
+  },
+  "AGENT-strategy_specialist-1778353675789-289006": {
+    "agent_id": "AGENT-strategy_specialist-1778353675789-289006",
+    "kind": "strategy_specialist",
+    "name": "specialist_cx_price_basis_clone",
+    "specialization": {
+      "strategy": "cx_price_basis"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "cx_price_basis",
+      "trust_log": [
+        {
+          "delta": -1.0,
+          "reason": "integration_test_zero",
+          "ts": "2026-05-09T19:07:55.797517+00:00"
+        }
+      ]
+    },
+    "confidence": 0.4,
+    "trust_score": 0.0,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": "AGENT-strategy_specialist-1778349366201-7616bf",
+      "generation": 1,
+      "mutations": [
+        {
+          "op": "clone",
+          "ts": "2026-05-09T19:07:55.789903+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "zero_alloc_test"
+        },
+        {
+          "op": "retire",
+          "ts": "2026-05-09T19:07:55.797517+00:00",
+          "requested_by": "integration_test_isolated",
+          "reason": "cleanup"
+        }
+      ],
+      "siblings": []
+    },
+    "status": "retired",
+    "created_at": "2026-05-09T19:07:55.789903+00:00",
+    "last_active": "2026-05-09T19:07:55.797517+00:00"
+  },
+  "AGENT-strategy_specialist-1778395911512-3525dc": {
+    "agent_id": "AGENT-strategy_specialist-1778395911512-3525dc",
+    "kind": "strategy_specialist",
+    "name": "specialist_chart_pattern",
+    "specialization": {
+      "strategy": "chart_pattern"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "chart_pattern"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-10T06:51:51.512609+00:00",
+    "last_active": "2026-05-10T06:51:51.512609+00:00"
+  },
+  "AGENT-strategy_specialist-1778405827145-e1ff50": {
+    "agent_id": "AGENT-strategy_specialist-1778405827145-e1ff50",
+    "kind": "strategy_specialist",
+    "name": "specialist_mfi_divergence",
+    "specialization": {
+      "strategy": "mfi_divergence"
+    },
+    "goals": [
+      "maximize win rate within specialty",
+      "preserve capital during regime mismatch"
+    ],
+    "beliefs": {
+      "specialty": "mfi_divergence"
+    },
+    "confidence": 0.5,
+    "trust_score": 0.5,
+    "personality_bias": {
+      "risk_aversion": 0.5,
+      "patience": 0.5,
+      "contrarianism": 0.3,
+      "conviction_strength": 0.5
+    },
+    "performance": {
+      "decisions_made": 0,
+      "correct_decisions": 0,
+      "avg_pnl_attributed": 0.0,
+      "last_outcomes": []
+    },
+    "lineage": {
+      "parent_id": null,
+      "generation": 0,
+      "mutations": [],
+      "siblings": []
+    },
+    "status": "active",
+    "created_at": "2026-05-10T09:37:07.145674+00:00",
+    "last_active": "2026-05-10T09:37:07.145674+00:00"
+  }
+}

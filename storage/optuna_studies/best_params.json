@@ -1,0 +1,16 @@
+{
+  "params": {
+    "min_confidence": 62.5,
+    "sl_atr_mult": 2.9000000000000004,
+    "tp_atr_mult": 3.5,
+    "leverage_scale": 1.1,
+    "weight_trend": 0.5,
+    "weight_momentum": 0.5,
+    "weight_breakout": 2.5,
+    "weight_orderflow": 2.5,
+    "weight_ict": 2.4000000000000004,
+    "weight_vol_surface": 2.3
+  },
+  "score": -0.025832477131657143,
+  "ts": 1778402663.3167262
+}

@@ -1,0 +1,1 @@
+{"symbol": "VETUSDT", "strategy": "roc_momentum", "mfe_samples": [2.033669757461881], "mae_samples": [0.1709892510055626], "avg_mfe": 2.033669757461881, "avg_mae": 0.1709892510055626, "p75_mfe": 2.033669757461881, "p25_mae": 0.1709892510055626, "count": 1}

@@ -1,0 +1,167 @@
+[
+  {
+    "name": "evolved_202177",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "roc_10",
+        "operator": "<",
+        "value1": 6.238,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 1.793,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rsi_14",
+        "operator": "<",
+        "value1": 46.107,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 2.716,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 2.2202,
+    "generation": 6
+  },
+  {
+    "name": "evolved_212132",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "roc_10",
+        "operator": "<",
+        "value1": 6.238,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 1.793,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rsi_14",
+        "operator": "<",
+        "value1": 46.107,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 2.716,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 2.2202,
+    "generation": 6
+  },
+  {
+    "name": "evolved_220710",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "roc_10",
+        "operator": "<",
+        "value1": 6.238,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 1.817,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rsi_14",
+        "operator": "<",
+        "value1": 46.376,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 2.716,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 2.2202,
+    "generation": 6
+  },
+  {
+    "name": "evolved_230058",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "roc_10",
+        "operator": "<",
+        "value1": 9.344,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 1.817,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rsi_14",
+        "operator": "<",
+        "value1": 46.376,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 2.716,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 2.2202,
+    "generation": 7
+  },
+  {
+    "name": "evolved_230058",
+    "direction": 1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "roc_10",
+        "operator": "<",
+        "value1": 6.238,
+        "value2": 0.0
+      },
+      {
+        "indicator": "macd_hist",
+        "operator": "<",
+        "value1": 1.793,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rsi_14",
+        "operator": "<",
+        "value1": 46.107,
+        "value2": 0.0
+      },
+      {
+        "indicator": "rel_volume",
+        "operator": "<",
+        "value1": 2.716,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 2.2202,
+    "generation": 7
+  }
+]

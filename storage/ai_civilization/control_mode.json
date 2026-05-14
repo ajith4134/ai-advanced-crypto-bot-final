@@ -1,0 +1,14 @@
+{
+  "mode": "paper_sovereign",
+  "authority": {
+    "signal": 0.0,
+    "sizing": 0.0,
+    "sl": 0.0,
+    "tp": 0.0,
+    "exit": 0.0,
+    "veto": 0.0
+  },
+  "bot_mode": "paper",
+  "promoted_at": "2026-05-09T19:07:57.462071+00:00",
+  "promoted_reason": "veto_reservation_test_restore"
+}

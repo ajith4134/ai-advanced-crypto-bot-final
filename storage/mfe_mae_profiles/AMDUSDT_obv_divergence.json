@@ -1,0 +1,1 @@
+{"symbol": "AMDUSDT", "strategy": "obv_divergence", "mfe_samples": [0.0, 0.007131167763095908], "mae_samples": [0.020299781322947495, 0.0], "avg_mfe": 0.003565583881547954, "avg_mae": 0.010149890661473747, "p75_mfe": 0.007131167763095908, "p25_mae": 0.0, "count": 2}

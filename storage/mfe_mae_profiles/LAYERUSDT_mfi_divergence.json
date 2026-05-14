@@ -1,0 +1,1 @@
+{"symbol": "LAYERUSDT", "strategy": "mfi_divergence", "mfe_samples": [0.3907401946328536], "mae_samples": [0.17413005013270216], "avg_mfe": 0.3907401946328536, "avg_mae": 0.17413005013270216, "p75_mfe": 0.3907401946328536, "p25_mae": 0.17413005013270216, "count": 1}

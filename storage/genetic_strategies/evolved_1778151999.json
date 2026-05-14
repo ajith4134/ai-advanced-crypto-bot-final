@@ -1,0 +1,167 @@
+[
+  {
+    "name": "evolved_910757",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 51.048,
+        "value2": 0.0
+      },
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 52.019,
+        "value2": 0.0
+      },
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 1.533,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.515,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.8254,
+    "generation": 10
+  },
+  {
+    "name": "evolved_916121",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 51.048,
+        "value2": 0.0
+      },
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 52.019,
+        "value2": 0.0
+      },
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 1.525,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.838,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.8254,
+    "generation": 11
+  },
+  {
+    "name": "evolved_916124",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 51.048,
+        "value2": 0.0
+      },
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 52.019,
+        "value2": 0.0
+      },
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 1.533,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.186,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.8254,
+    "generation": 11
+  },
+  {
+    "name": "evolved_922869",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 51.048,
+        "value2": 0.0
+      },
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 52.019,
+        "value2": 0.0
+      },
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 1.533,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.515,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.8254,
+    "generation": 10
+  },
+  {
+    "name": "evolved_922869",
+    "direction": -1,
+    "strength": 0.6,
+    "genes": [
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 51.048,
+        "value2": 0.0
+      },
+      {
+        "indicator": "adx",
+        "operator": "<",
+        "value1": 52.019,
+        "value2": 0.0
+      },
+      {
+        "indicator": "zscore_20",
+        "operator": "<",
+        "value1": 1.525,
+        "value2": 0.0
+      },
+      {
+        "indicator": "vwap_dev",
+        "operator": "<",
+        "value1": 2.838,
+        "value2": 0.0
+      }
+    ],
+    "fitness": 1.8254,
+    "generation": 11
+  }
+]

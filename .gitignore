@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# !! CREDENTIALS — never commit live API keys !!
+config/credentials.yaml
+
+# Logs
+*.log
+logs/
+storage/logs/
+
+# VSCode
+.vscode/
+
+# ML / AI — trained weight binaries (too large for git, retrain on first run)
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+checkpoints/
+catboost_info/
+storage/models/
+
+# Databases — trade history and tick data (contains live PnL, never commit)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+
+# Optuna hyperparameter search DB (binary, large)
+storage/optuna_studies/*.db
+
+# Cache
+.cache/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training outputs
+training_output.log
+
+# Runtime
+*.pid
+*.tmp
+
+# Git
+.git/
+
+# Node
+node_modules/
+
+# Docker
+docker-data/

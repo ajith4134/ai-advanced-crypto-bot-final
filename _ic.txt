@@ -1,0 +1,46 @@
+11:53:53 | INFO     | civ.control_mode     | Control mode loaded: paper_sovereign
+11:53:53 | INFO     | civ.council          | CivilizationCouncil loaded (36 deliberations)
+11:53:54 | INFO     | civ.memory.store     | Memory schema ready at D:\binance_trading_bot\storage\ai_civilization\memory.db
+11:53:54 | INFO     | civ.memory.vector    | VectorStore[integration_test] loaded (2 vectors)
+11:53:54 | INFO     | civ.memory.backfill  | Backfill complete: {'closed_trades': 10, 'procedural_cells': 87, 'episodic_events': 2156, 'short_term': 2016, 'semantic_rules': 9, 'strategic_rows': 125, 'rules_added': 0}
+11:53:54 | INFO     | civ.society.registry | AgentRegistry loaded 103 agents
+11:53:54 | INFO     | civ.society.seed     | seed_society: {'total_agents': 103, 'active_agents': 25, 'added_strategy_specialists': 0, 'added_regime_specialists': 0, 'added_risk_guardians': 0, 'known_strategies': 20, 'known_regimes': 5}
+11:53:54 | INFO     | civ.society.lifecycle | clone: AGENT-strategy_specialist-1778100283198-b77f94 -> AGENT-strategy_specialist-1778135034606-75dbcc (trust_ewma_test)
+11:53:54 | INFO     | civ.society.lifecycle | retire: AGENT-strategy_specialist-1778135034606-75dbcc (cleanup)
+11:53:54 | INFO     | civ.society.lifecycle | clone: AGENT-strategy_specialist-1778100283198-b77f94 -> AGENT-strategy_specialist-1778135034667-5e6fd0 (check)
+11:53:54 | INFO     | civ.society.lifecycle | retire: AGENT-strategy_specialist-1778135034667-5e6fd0 (cleanup)
+11:53:54 | INFO     | civ.society.lifecycle | clone: AGENT-strategy_specialist-1778100283198-b77f94 -> AGENT-strategy_specialist-1778135034723-655b0b (zero_alloc_test)
+11:53:54 | INFO     | civ.society.lifecycle | retire: AGENT-strategy_specialist-1778135034723-655b0b (cleanup)
+11:53:54 | INFO     | civ.evolution.registry | GenomeRegistry loaded 88 genomes
+11:53:55 | INFO     | civ.evolution.seed   | seed_genomes: {'created': 0, 'updated': 20, 'total': 88, 'active': 20, 'species_counts': {'momentum': 4, 'trend': 5, 'mean_reversion': 4, 'breakout': 1, 'pattern': 3, 'volume': 1, 'statistical_arb': 1, 'orderflow': 0, 'sentiment': 0, 'unknown': 1}}
+11:53:55 | INFO     | civ.evolution.graveyard | Graveyard loaded 0 records
+11:53:55 | INFO     | civ.evolution.registry | genome GEN-pattern-harmonic_pattern-1778099834507-141464: active -> graveyard (buried: integration_test)
+11:53:55 | WARNING  | civ.evolution.graveyard | buried genome GEN-pattern-harmonic_pattern-1778099834507-141464 (harmonic_pattern) cause=integration_test
+11:53:55 | INFO     | civ.evolution.registry | genome GEN-pattern-harmonic_pattern-1778099834507-141464: graveyard -> active (resurrect: integration_test_restore)
+11:53:55 | WARNING  | civ.evolution.graveyard | resurrected genome GEN-pattern-harmonic_pattern-1778099834507-141464 (integration_test_restore)
+11:53:57 | INFO     | civ.evolution.seed   | seed_genomes: {'created': 0, 'updated': 20, 'total': 88, 'active': 20, 'species_counts': {'momentum': 4, 'trend': 5, 'mean_reversion': 4, 'breakout': 1, 'pattern': 3, 'volume': 1, 'statistical_arb': 1, 'orderflow': 0, 'sentiment': 0, 'unknown': 1}}
+11:53:57 | INFO     | civ.evolution.mutation | mutate: parent=GEN-momentum-dual_momentum-1778099834230-7d0d56 -> child=GEN-momentum-dual_momentum-1778135037049-9f8538 (intensity=0.20, reason=check)
+11:53:57 | INFO     | civ.evolution.crossbreed | crossbreed: GEN-momentum-dual_momentum-1778099834230-7d0d56 + GEN-momentum-roc_momentum-1778099834230-cbb409 -> GEN-momentum-dual_momentum_x_roc_momentum-1778135037260-8ad503 (entry from GEN-momentum-dual_momentum-1778099834230-7d0d56, risk from GEN-momentum-roc_momentum-1778099834230-cbb409)
+11:53:59 | WARNING  | civ.control_mode     | Control mode changed: paper_sovereign -> live_stage_1  reason=veto_reservation_test
+11:53:59 | WARNING  | civ.control_mode     | Control mode changed: live_stage_1 -> paper_sovereign  reason=veto_reservation_test_restore
+11:53:59 | INFO     | civ.control_mode     | Organ authority override: signal -> 0.00
+11:53:59 | INFO     | civ.control_mode     | Organ authority override: sizing -> 0.00
+11:53:59 | INFO     | civ.control_mode     | Organ authority override: sl -> 0.00
+11:53:59 | INFO     | civ.control_mode     | Organ authority override: tp -> 0.00
+11:53:59 | INFO     | civ.control_mode     | Organ authority override: exit -> 0.00
+11:53:59 | INFO     | civ.control_mode     | Organ authority override: veto -> 0.00
+11:53:59 | INFO     | civ.bot_reader       | BotReader attached to: ['ensemble', 'live_trader', 'paper_trader', 'risk_manager', 'scanner', 'trader']
+11:53:59 | INFO     | civ.reflection.reflector | Reflector subscribed to TRADE_CLOSED
+11:53:59 | INFO     | civ.society.registry | AgentRegistry subscribed to TRADE_CLOSED
+11:53:59 | INFO     | civ.evolution.shadow_trader | ShadowTrader subscribed to TRADE_OPENED + TRADE_CLOSED
+11:54:00 | INFO     | civ.evolution.seed   | seed_genomes: {'created': 0, 'updated': 20, 'total': 90, 'active': 20, 'species_counts': {'momentum': 4, 'trend': 5, 'mean_reversion': 4, 'breakout': 1, 'pattern': 3, 'volume': 1, 'statistical_arb': 1, 'orderflow': 0, 'sentiment': 0, 'unknown': 1}}
+11:54:00 | INFO     | civ.society.seed     | seed_society: {'total_agents': 106, 'active_agents': 25, 'added_strategy_specialists': 0, 'added_regime_specialists': 0, 'added_risk_guardians': 0, 'known_strategies': 20, 'known_regimes': 5}
+11:54:00 | INFO     | civ.memory.backfill  | Backfill complete: {'closed_trades': 900, 'procedural_cells': 87, 'episodic_events': 2218, 'short_term': 2017, 'semantic_rules': 9, 'strategic_rows': 129, 'rules_added': 4}
+11:54:00 | INFO     | civ.hooks            | Civilization boot complete: {'booted': True, 'subscribed': ['reflector', 'agent_registry', 'shadow_trader', 'bot_kill_switch_observer', 'regime_observer'], 'errors': [], 'bot_components': ['ensemble', 'live_trader', 'paper_trader', 'risk_manager', 'scanner', 'trader'], 'control_mode': 'paper_sovereign', 'seed_genomes': 'ok', 'seed_society': 'ok', 'backfill': 'ok', 'initial_meta_audit': 'ok'}
+11:54:00 | INFO     | civ.hooks            | Civilization shutdown: {'saved': ['civilization_council', 'meta_council_board', 'auto_revoke'], 'unsubscribed': ['bot.kill_switch', 'regime.changed'], 'errors': []}
+11:54:00 | INFO     | civ.control_mode     | Organ authority override: signal -> 0.00
+11:54:00 | INFO     | civ.control_mode     | Organ authority override: sizing -> 0.00
+11:54:00 | INFO     | civ.control_mode     | Organ authority override: sl -> 0.00
+11:54:00 | INFO     | civ.control_mode     | Organ authority override: tp -> 0.00
+11:54:00 | INFO     | civ.control_mode     | Organ authority override: exit -> 0.00
+11:54:00 | INFO     | civ.control_mode     | Organ authority override: veto -> 0.00

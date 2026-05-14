@@ -1,0 +1,420 @@
+# ============================================================
+# MODULE REGISTRY — Single source of truth for every
+# intelligence module in the bot.
+#
+# Fields per module:
+#   enabled      — true/false  (false = loaded but inactive)
+#   module       — dotted Python import path
+#   getter       — singleton accessor function name
+#   startup      — function to call in main.py at boot (or null)
+#   feeds_into   — which components consume this module's output
+#   min_trades   — cold-start threshold (0 = always active)
+#   status       — LIVE / ORPHANED / DEAD (set by audit, not runtime)
+#   notes        — context / warnings
+# ============================================================
+
+# ── CATEGORY 1: Core ML Models ───────────────────────────────────────────────
+# Always running, no cold-start gate.
+
+- id: master_ensemble
+  enabled: true
+  module: ml.models.ensemble
+  getter: null          # instantiated directly as MasterEnsemble()
+  startup: null
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+  notes: "LSTM/BiLSTM/GRU/CNN + XGBoost/LGB/CatBoost voting ensemble"
+
+- id: rl_ensemble
+  enabled: true
+  module: ml.rl.rl_agents
+  getter: null          # instantiated as RLEnsemble()
+  startup: null
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+  notes: "PPO, DQN, A2C, SAC, TD3, CQL, HierarchicalRL agents"
+
+- id: master_trainer
+  enabled: true
+  module: ml.trainer
+  getter: null          # instantiated as MasterTrainer()
+  startup: _run_initial_training
+  feeds_into: [master_ensemble]
+  min_trades: 0
+  status: LIVE
+  notes: "Full + incremental training, 6h cycle, threshold=20 records"
+
+- id: hmm_regime
+  enabled: true
+  module: analysis.signal_processor
+  getter: get_hmm
+  startup: _train_hmm_at_startup
+  feeds_into: [paper_trader, live_trader, direction_bias, online_direction_learner]
+  min_trades: 0
+  status: LIVE
+  notes: "4-state HMM: bull/bear/ranging/volatile"
+
+# ── CATEGORY 2: Intelligence Gates ───────────────────────────────────────────
+# Modify trade entry decisions. Conservative cold-start gates.
+
+- id: online_direction_learner
+  enabled: true
+  module: ml.online_direction_learner
+  getter: get_direction_learner
+  startup: get_direction_learner   # initialise on boot so river model loads
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 200                  # phase 0 = shadow only until 200 trades
+  status: LIVE                     # newly wired — was ORPHANED before 2026-05-14
+  notes: >
+    river AdaptiveRandomForest/LogisticRegression, online per-trade updates.
+    Phase 0 (0-199): shadow only. Phase 1 (200-499): 20% weight.
+    Phase 2 (500-999): 40% weight. Phase 3 (1000+): 60% weight.
+
+- id: direction_bias_learner
+  enabled: true
+  module: ml.direction_bias_learner
+  getter: get_direction_bias
+  startup: get_direction_bias      # pre-warm from DB cache at boot
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 50                   # neutral below 50 trades
+  status: LIVE
+  notes: "MFE/MAE quality ratio per symbol/strategy/regime. 6h lazy refresh."
+
+- id: winner_pattern_miner
+  enabled: true
+  module: ml.winner_pattern_miner
+  getter: get_winner_pattern_miner
+  startup: null
+  feeds_into: [paper_trader, live_trader, signal_ranker]
+  min_trades: 1000                 # gated — trio_active threshold
+  status: LIVE
+  notes: "Mines winning trade fingerprints. Active at 1000+ closed trades."
+
+- id: meta_failure_predictor
+  enabled: true
+  module: ml.meta_failure_predictor
+  getter: get_meta_failure_predictor
+  startup: null
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 1000                 # gated — trio_active threshold
+  status: LIVE
+  notes: "Predicts strategy failure probability from regime + history."
+
+- id: survival_governor
+  enabled: true
+  module: trading.survival_governor
+  getter: get_survival_governor
+  startup: null                    # lazy init via traders
+  feeds_into: [paper_trader, live_trader, direction_bias_learner]
+  min_trades: 0
+  status: LIVE
+  notes: "Hard governance: enforces exploration floor, engine authority."
+
+- id: rejection_tracker
+  enabled: true
+  module: trading.rejection_tracker
+  getter: get_rejection_tracker
+  startup: null                    # lazy init via traders
+  feeds_into: [paper_trader, live_trader, dashboard]
+  min_trades: 3                    # per-gate min for stats display
+  status: LIVE
+  notes: "Simulates rejected trades for 20 bars to audit gate accuracy."
+
+- id: signal_ranker
+  enabled: true
+  module: trading.signal_ranker
+  getter: null
+  startup: null
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+  notes: "EV-based signal ranking; contextual win rate from winner_pattern_miner."
+
+# ── CATEGORY 3: Risk & Portfolio ─────────────────────────────────────────────
+
+- id: tailgate_calibrator
+  enabled: true
+  module: ml.models.tailgate_calibrator
+  getter: get_tailgate_calibrator
+  startup: bootstrap_from_db       # seeds from trade history at boot
+  feeds_into: [exit_engine]
+  min_trades: 5                    # blending starts at 5 trades per segment
+  status: LIVE
+  notes: "Adaptive trailing-stop thresholds per strategy/trade_type/idea segment."
+
+- id: advanced_risk
+  enabled: true
+  module: portfolio.advanced_risk
+  getter: get_advanced_risk_manager
+  startup: get_advanced_risk_manager
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+  notes: "DD-constrained sizing, 5% floor on dd_size, confidence-proportional."
+
+- id: portfolio_optimizer
+  enabled: true
+  module: portfolio.optimizer
+  getter: null
+  startup: null
+  feeds_into: [risk_manager]
+  min_trades: 0
+  status: LIVE
+  notes: "PyPortfolioOpt + riskfolio. latest_allocation.json → 0.8–1.1× capital."
+
+# ── CATEGORY 4: Market Analysis ──────────────────────────────────────────────
+
+- id: concept_drift
+  enabled: true
+  module: ml.concept_drift
+  getter: get_drift_monitor
+  startup: get_drift_monitor
+  feeds_into: [paper_trader, live_trader, trainer]
+  min_trades: 0
+  status: LIVE
+  notes: "ADWIN, DDM, KSWIN. Triggers re-train on detected drift."
+
+- id: microstructure
+  enabled: true
+  module: analysis.market_microstructure
+  getter: null                     # module-level get_microstructure_features()
+  startup: null
+  feeds_into: [risk_manager, ml_features]
+  min_trades: 0
+  status: LIVE
+  notes: "Kyle lambda, Amihud illiquidity, Lee-Ready OFI. 5min cache per symbol."
+
+- id: liquidation_cascade
+  enabled: true
+  module: analysis.liquidation_cascade
+  getter: get_cascade_detector
+  startup: get_cascade_detector
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: options_monitor
+  enabled: true
+  module: analysis.options_signals
+  getter: get_options_monitor
+  startup: get_options_monitor
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: onchain_advanced
+  enabled: true
+  module: analysis.onchain_advanced
+  getter: get_advanced_onchain
+  startup: get_advanced_onchain
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: cross_exchange_ob
+  enabled: true
+  module: data.cross_exchange_orderbook
+  getter: get_cross_exchange_aggregator
+  startup: get_cross_exchange_aggregator
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: pairs_trading
+  enabled: true
+  module: strategies.pairs_trading
+  getter: get_pairs_monitor
+  startup: get_pairs_monitor
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: funding_arb
+  enabled: true
+  module: strategies.funding_arbitrage
+  getter: get_funding_monitor
+  startup: get_funding_monitor
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+# ── CATEGORY 5: Sentiment ────────────────────────────────────────────────────
+
+- id: news_sentiment
+  enabled: true
+  module: sentiment.news_analyzer
+  getter: get_news_analyzer
+  startup: get_news_analyzer
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: social_sentiment
+  enabled: true
+  module: sentiment.social_analyzer
+  getter: get_social_analyzer
+  startup: get_social_analyzer
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: onchain_sentiment
+  enabled: true
+  module: sentiment.onchain
+  getter: get_onchain_analyzer
+  startup: get_onchain_analyzer
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+# ── CATEGORY 6: Meta AI ──────────────────────────────────────────────────────
+
+- id: meta_ai_controller
+  enabled: true
+  module: meta_ai.controller
+  getter: get_meta_ai
+  startup: get_meta_ai
+  feeds_into: [paper_trader, live_trader, trainer]
+  min_trades: 0
+  status: LIVE
+
+- id: cognitive_immune
+  enabled: true
+  module: meta_ai.cognitive_immune_system
+  getter: get_cognitive_immune
+  startup: get_cognitive_immune
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: drawdown_at_risk
+  enabled: true
+  module: meta_ai.drawdown_at_risk
+  getter: get_dar
+  startup: get_dar
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+
+- id: world_model
+  enabled: true
+  module: ml.models.world_model
+  getter: get_dreamer_trainer
+  startup: get_dreamer_trainer
+  feeds_into: []                   # background training only, predictions unused
+  min_trades: 0
+  status: LIVE
+  notes: "Dreamer v3 world model. Trained in background; predictions not yet fed to ensemble."
+
+- id: llm_analyst
+  enabled: true
+  module: meta_ai.llm_analyst
+  getter: null
+  startup: null
+  feeds_into: [code, config]
+  min_trades: 0
+  status: LIVE
+  notes: "Claude API. Reads own code, suggests changes. 24h cycle. Needs ANTHROPIC_API_KEY."
+
+- id: shadow_mode
+  enabled: true
+  module: trading.shadow_mode
+  getter: get_shadow_tracker
+  startup: get_shadow_tracker
+  feeds_into: [paper_trader, live_trader, dashboard]
+  min_trades: 0
+  status: LIVE
+
+# ── CATEGORY 7: AI Civilization ──────────────────────────────────────────────
+
+- id: ai_civilization
+  enabled: true
+  module: ai_civilization.hooks
+  getter: null
+  startup: civilization_boot
+  feeds_into: [paper_trader, live_trader]
+  min_trades: 0
+  status: LIVE
+  notes: "Multi-agent society, civilization council, alpha architect, genome evolution."
+
+# ── CATEGORY 8: ORPHANED — implemented but not wired ─────────────────────────
+# These exist as complete files but nothing calls them in the trade loop.
+
+- id: causal_inference
+  enabled: false
+  module: ml.causal_inference
+  getter: get_causal_engine
+  startup: null
+  feeds_into: []
+  min_trades: 0
+  status: ORPHANED
+  notes: >
+    INCOMPATIBLE: dowhy 0.14 requires numpy>2.0 which breaks shap/riskfolio.
+    Cannot be enabled until a compatible version of dowhy exists or the stack
+    is split into two venvs. get_causal_engine() never called anywhere.
+
+- id: adversarial_trainer
+  enabled: false
+  module: ml.training.adversarial_trainer
+  getter: get_adversarial_trainer
+  startup: null
+  feeds_into: []
+  min_trades: 0
+  status: ORPHANED
+  notes: "Implemented but get_adversarial_trainer() never called. Wire into trainer.py."
+
+- id: neural_ode
+  enabled: false
+  module: ml.models.neural_ode
+  getter: null
+  startup: null
+  feeds_into: []
+  min_trades: 0
+  status: ORPHANED
+  notes: "torchdiffeq installed. NeuralODEModel class exists. Never in prediction path."
+
+# ── CATEGORY 9: DEAD CODE — never imported, safe to delete ───────────────────
+
+- id: exit_ensemble
+  enabled: false
+  module: ml.models.exit_ensemble
+  getter: null
+  startup: null
+  feeds_into: []
+  min_trades: 0
+  status: DEAD
+  notes: >
+    Duplicates LSTMExitPredictor, OptimalStoppingExit, QuantileExitPredictor,
+    SACExitAgent from other files. Never imported anywhere. DELETED 2026-05-14.
+
+- id: nbeats_model
+  enabled: false
+  module: ml.models.nbeats_model
+  getter: null
+  startup: null
+  feeds_into: []
+  min_trades: 0
+  status: DEAD
+  notes: "Stub model, weights=0.0, never in prediction path. DELETED 2026-05-14."
+
+- id: patchtst_model
+  enabled: false
+  module: ml.models.patchtst_model
+  getter: null
+  startup: null
+  feeds_into: []
+  min_trades: 0
+  status: DEAD
+  notes: "Stub model, never used. DELETED 2026-05-14."
+
+- id: tft_model
+  enabled: false
+  module: ml.models.tft_model
+  getter: null
+  startup: null
+  feeds_into: []
+  min_trades: 0
+  status: DEAD
+  notes: "Stub model, never used. DELETED 2026-05-14."

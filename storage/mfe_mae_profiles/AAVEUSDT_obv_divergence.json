@@ -1,0 +1,1 @@
+{"symbol": "AAVEUSDT", "strategy": "obv_divergence", "mfe_samples": [0.2371824240962133], "mae_samples": [0.1779367650849592], "avg_mfe": 0.2371824240962133, "avg_mae": 0.1779367650849592, "p75_mfe": 0.2371824240962133, "p25_mae": 0.1779367650849592, "count": 1}
