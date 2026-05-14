@@ -563,6 +563,22 @@ class MasterTrainer:
         except Exception as _adve:
             log.debug(f"Adversarial augmentation error: {_adve}")
 
+        # ── Causal feature ranking (non-blocking, logging only) ──────────────
+        # Uses Granger causality (statsmodels) to log which features have true
+        # predictive causality vs mere correlation. DoWhy is optional.
+        try:
+            import pandas as _pd
+            from ml.causal_inference import CausalFeatureRanker
+            _cfr = CausalFeatureRanker()
+            _feat_df = _pd.DataFrame(X_sc[:500])   # cap at 500 rows for speed
+            _target  = _pd.Series(yd[:500].astype(float))
+            _ranked  = _cfr.analyze_features(_feat_df, _target)
+            if _ranked is not None and len(_ranked) > 0:
+                _top = list(_ranked.head(5).index) if hasattr(_ranked, "head") else []
+                log.info(f"[CausalRanker] Top causal features: {_top}")
+        except Exception as _cfe:
+            log.debug(f"[CausalRanker] skipped: {_cfe}")
+
         trained_any = False
 
         # ── Tree ensemble (fastest, most data-efficient) ───────────────────────
@@ -1199,6 +1215,25 @@ class MasterTrainer:
 
             if scale_features(features[:1]).shape == features[:1].shape:
                 features = scale_features(features)
+
+            # Adversarial hardening: augment 20% of RL observations with
+            # crypto-specific attacks (wash-trading, flash-crash, spoofing)
+            # so agents learn to hold/exit on suspicious inputs rather than
+            # chasing fake signals.
+            try:
+                from ml.training.adversarial_trainer import get_adversarial_trainer
+                _adv = get_adversarial_trainer(epsilon=0.05)
+                _n_adv = max(1, int(len(features) * 0.20))
+                _idx   = np.random.choice(len(features), _n_adv, replace=False)
+                _adv_feats = features.copy()
+                for _i in _idx:
+                    _adv_feats[_i] = _adv.perturb(features[_i])
+                features = np.concatenate([features, _adv_feats[_idx]])
+                prices   = np.concatenate([prices,   prices[_idx]])
+                log.info(f"RL adversarial augmentation: {len(features)} samples "
+                         f"(+{_n_adv} perturbed — wash/crash/spoof hardening)")
+            except Exception as _adve:
+                log.debug(f"RL adversarial augmentation skipped: {_adve}")
 
             results = {}
             for agent, name in [(self._ppo, "PPO"), (self._dqn, "DQN"), (self._a2c, "A2C")]:

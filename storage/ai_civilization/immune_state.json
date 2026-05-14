@@ -1,10 +1,6 @@
 {
   "strategy_size_mults": {},
-  "confidence_adjustments": {
-    "_global_drift_penalty": -5.0
-  },
-  "active_flags": [
-    "epistemic_drift:91_in_log"
-  ],
-  "last_audit": 1778407927.5305846
+  "confidence_adjustments": {},
+  "active_flags": [],
+  "last_audit": 1778753494.9153764
 }

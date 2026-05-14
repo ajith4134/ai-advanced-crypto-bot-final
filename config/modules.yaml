@@ -343,37 +343,43 @@
 # These exist as complete files but nothing calls them in the trade loop.
 
 - id: causal_inference
-  enabled: false
+  enabled: true
   module: ml.causal_inference
   getter: get_causal_engine
   startup: null
-  feeds_into: []
+  feeds_into: [trainer]
   min_trades: 0
-  status: ORPHANED
+  status: LIVE
   notes: >
-    INCOMPATIBLE: dowhy 0.14 requires numpy>2.0 which breaks shap/riskfolio.
-    Cannot be enabled until a compatible version of dowhy exists or the stack
-    is split into two venvs. get_causal_engine() never called anywhere.
+    Granger causality + optional DoWhy SCM. DoWhy is optional — falls back to
+    statsmodels Granger causality (always available). Called in
+    trainer.incremental_update() to log causally predictive features.
 
 - id: adversarial_trainer
-  enabled: false
+  enabled: true
   module: ml.training.adversarial_trainer
   getter: get_adversarial_trainer
   startup: null
-  feeds_into: []
+  feeds_into: [trainer, rl_agents]
   min_trades: 0
-  status: ORPHANED
-  notes: "Implemented but get_adversarial_trainer() never called. Wire into trainer.py."
+  status: LIVE
+  notes: >
+    apply_adversarial_augmentation() wired into incremental_update() (supervised
+    models). AdversarialRLTrainer now also wired into train_rl_agents() to harden
+    PPO/DQN/A2C against wash-trading, flash-crash, and spoofing inputs.
 
 - id: neural_ode
-  enabled: false
+  enabled: true
   module: ml.models.neural_ode
-  getter: null
+  getter: get_neural_ode_trainer
   startup: null
-  feeds_into: []
+  feeds_into: [ensemble]
   min_trades: 0
-  status: ORPHANED
-  notes: "torchdiffeq installed. NeuralODEModel class exists. Never in prediction path."
+  status: LIVE
+  notes: >
+    Continuous-time price dynamics (Chen 2018). Training wired into
+    MasterTrainer.train_all(). Loading + prediction wired into
+    MasterEnsemble.load_all() and predict(). Activates once is_trained=True.
 
 # ── CATEGORY 9: DEAD CODE — never imported, safe to delete ───────────────────
 

@@ -1,0 +1,28 @@
+{
+  "saved_at": 1778753222.4130068,
+  "regime_map": {
+    "proactive_exploration": {}
+  },
+  "windows": {
+    "proactive_exploration": {
+      "outcomes": [
+        true
+      ],
+      "pnl_pcts": [
+        27.7126761896947
+      ],
+      "mfes": [
+        2.2619415151193216
+      ],
+      "maes": [
+        0.07922146403077865
+      ],
+      "regimes": [
+        "unknown"
+      ],
+      "confidences": [
+        65.0
+      ]
+    }
+  }
+}

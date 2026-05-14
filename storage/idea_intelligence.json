@@ -54,5 +54,13 @@
     "suspended": false,
     "suspended_at": null,
     "last_fired_at": "2026-05-10T10:13:26.474104+00:00"
+  },
+  "BTC_ETH_STAT_ARB": {
+    "wins": 1,
+    "total": 1,
+    "total_pnl": 27.7126761896947,
+    "suspended": false,
+    "suspended_at": null,
+    "last_fired_at": "2026-05-14T10:07:01.987746+00:00"
   }
 }

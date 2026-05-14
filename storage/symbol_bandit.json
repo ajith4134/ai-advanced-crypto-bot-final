@@ -1,0 +1,19 @@
+{
+  "total_trades": 1,
+  "saved_at": 1778753222.4160066,
+  "arms": {
+    "AIGENSYNUSDT": {
+      "alpha": 1.98,
+      "beta": 0.98,
+      "last_updated": 1778753222.4140062
+    }
+  },
+  "long_arms": {
+    "AIGENSYNUSDT": {
+      "alpha": 1.98,
+      "beta": 0.98,
+      "last_updated": 1778753222.4140062
+    }
+  },
+  "short_arms": {}
+}

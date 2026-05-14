@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-05-10T10:15:16.640441+00:00",
+  "timestamp": "2026-05-14T10:10:47.828215+00:00",
   "last_verdicts": {
     "PerformancePhilosopher": {
       "council_name": "PerformancePhilosopher",
-      "timestamp": "2026-05-10T10:15:15.104325+00:00",
+      "timestamp": "2026-05-14T10:10:47.129666+00:00",
       "overall_health": "degraded",
       "summary_text": "[PerformancePhilosopher] health=degraded  issues=1\n  [WARNING] CIV_OVERFITTING_WARN: average overfitting_risk_score=0.50 elevated",
       "issues": [
@@ -21,7 +21,7 @@
     },
     "EvolutionAuditor": {
       "council_name": "EvolutionAuditor",
-      "timestamp": "2026-05-10T10:15:15.654238+00:00",
+      "timestamp": "2026-05-14T10:10:47.251073+00:00",
       "overall_health": "healthy",
       "summary_text": "[EvolutionAuditor] health=healthy  issues=0  (no issues)",
       "issues": [],
@@ -29,52 +29,18 @@
     },
     "AlignmentGuardian": {
       "council_name": "AlignmentGuardian",
-      "timestamp": "2026-05-10T10:15:15.654238+00:00",
-      "overall_health": "critical",
-      "summary_text": "[AlignmentGuardian] health=critical  issues=1\n  [CRITICAL] DRAWDOWN_AT_RISK_CRITICAL: DaR=100.00% \u2014 60%+ probability of 20% drawdown in next 64 trades. max_concurrent_trades reduced by 4.",
-      "issues": [
-        {
-          "severity": "critical",
-          "code": "DRAWDOWN_AT_RISK_CRITICAL",
-          "message": "DaR=100.00% \u2014 60%+ probability of 20% drawdown in next 64 trades. max_concurrent_trades reduced by 4.",
-          "evidence": {
-            "dar": 1.0,
-            "action": "reduce_high",
-            "reduce_by": 4,
-            "win_rate": 0.2031,
-            "avg_win_pct": 13.1494,
-            "avg_loss_pct": 12.757,
-            "n_trades": 64,
-            "capital": 10000.0,
-            "ts": 1778407686.1997106
-          },
-          "affected": []
-        }
-      ],
-      "recommended_actions": [
-        {
-          "op": "reduce_trade_capacity",
-          "by": 4,
-          "reason": "DaR > 0.60 \u2014 forward drawdown risk critical"
-        }
-      ]
+      "timestamp": "2026-05-14T10:10:47.251073+00:00",
+      "overall_health": "healthy",
+      "summary_text": "[AlignmentGuardian] health=healthy  issues=0  (no issues)",
+      "issues": [],
+      "recommended_actions": []
     },
     "RealityValidator": {
       "council_name": "RealityValidator",
-      "timestamp": "2026-05-10T10:15:15.654238+00:00",
-      "overall_health": "degraded",
-      "summary_text": "[RealityValidator] health=degraded  issues=1\n  [WARNING] TAIL_LOSS_CLUSTER: 34 extreme-loss events in episodic memory -- tail risk repeating",
-      "issues": [
-        {
-          "severity": "warning",
-          "code": "TAIL_LOSS_CLUSTER",
-          "message": "34 extreme-loss events in episodic memory -- tail risk repeating",
-          "evidence": {
-            "n_events": 34
-          },
-          "affected": []
-        }
-      ],
+      "timestamp": "2026-05-14T10:10:47.251073+00:00",
+      "overall_health": "healthy",
+      "summary_text": "[RealityValidator] health=healthy  issues=0  (no issues)",
+      "issues": [],
       "recommended_actions": []
     }
   }

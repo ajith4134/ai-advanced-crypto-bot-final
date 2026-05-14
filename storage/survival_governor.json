@@ -1,0 +1,14 @@
+{
+  "saved_at": 1778753222.7921443,
+  "trade_types": [
+    true
+  ],
+  "session_pnls": [],
+  "current_session_pnl": 53.01932593090731,
+  "session_trade_count": 1,
+  "degraded_mode": false,
+  "consecutive_negative": 0,
+  "consecutive_positive": 0,
+  "engines": {},
+  "consistency": {}
+}

@@ -31,6 +31,15 @@ import threading
 from pathlib import Path
 from datetime import datetime, timezone
 
+# ── Force UTF-8 stdout/stderr so Unicode log characters (→ ✓ etc.) don't
+# crash on Windows terminals that default to cp1252.
+for _stream in (sys.stdout, sys.stderr):
+    if _stream and hasattr(_stream, "reconfigure"):
+        try:
+            _stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
 # ── Path setup ────────────────────────────────────────────────────────────────
 ROOT = Path(__file__).parent
 sys.path.insert(0, str(ROOT))
